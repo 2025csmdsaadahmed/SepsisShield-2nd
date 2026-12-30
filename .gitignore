@@ -1,0 +1,14 @@
+# Large datasets (exceeds GitHub 100 MB file limit)
+*.csv
+*.zip
+Dataset.csv
+SepsisShield_Cleaned_Dataset.csv
+
+# macOS & Python caches
+.DS_Store
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
